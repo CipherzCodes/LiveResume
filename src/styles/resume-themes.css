@@ -1,0 +1,70 @@
+/* Base */
+.resume {
+  background: white;
+  color: #111;
+}
+
+/* 📰 Editorial (default) */
+.resume.editorial {
+  font-family: ui-sans-serif, system-ui;
+  padding: 64px;
+}
+
+/* 📄 Classic PDF */
+.resume.classic {
+  font-family: "Times New Roman", serif;
+  padding: 48px;
+  font-size: 14px;
+}
+
+/* ⚡ Compact */
+.resume.compact {
+  font-family: Arial, sans-serif;
+  padding: 32px;
+  font-size: 13px;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  .resume {
+    padding: 0;
+  }
+}
+
+/* Hide non-content UI when printing */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+
+  body {
+    background: white;
+  }
+
+  .resume {
+    padding: 0;
+  }
+}
+
+@media print {
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+
+  section {
+    page-break-inside: avoid;
+  }
+}

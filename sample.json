@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "version": "1.0",
+    "generated_for_job": "Senior Software Engineer – Applied AI",
+    "generated_at": "2026-01-12T18:30:00Z",
+    "notes": "Tailored for AI product engineering roles with strong system design focus"
+  },
+  "profile": {
+    "name": "Jeyesh Vishnu S",
+    "title": "Senior Software Engineer · Applied AI & Product Systems",
+    "summary": "Software engineer with experience building scalable, AI-driven products. Strong focus on system design, clean architecture, and production-ready machine learning integrations. Comfortable owning features end-to-end from design to deployment."
+  },
+  "experience": [
+    {
+      "company": "Novacis Digital",
+      "role": "Software Engineer",
+      "period": "2024 — Present",
+      "description": "Working on AI-powered product research and development initiatives, focusing on applied machine learning, backend architecture, and scalable frontend systems.",
+      "highlights": [
+        "Designed modular backend services for AI-powered workflows",
+        "Integrated LLM-based features into production applications",
+        "Collaborated closely with product teams to ship scalable features"
+      ]
+    }
+  ],
+  "skills": {
+    "primary": [
+      "System Design",
+      "Applied AI",
+      "Backend Architecture",
+      "API Design"
+    ],
+    "secondary": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Cloud Architecture"
+    ],
+    "tools": [
+      "Supabase",
+      "PostgreSQL",
+      "AWS",
+      "CI/CD",
+      "Tailwind CSS"
+    ]
+  }
+}
